@@ -1,0 +1,110 @@
+{
+  "_id": "P1001",
+  "product_name": "Laptop",
+  "category": "Electronics",
+  "price": 120000,
+  "currency": "PKR",
+  "brand": {
+    "name": "Dell",
+    "country": "USA",
+    "warranty": {
+      "period": "2 Years",
+      "type": "International",
+      "service_centers": [
+        {
+          "city": "Karachi",
+          "address": "Shahrah-e-Faisal, Dell Service Center",
+          "contact": "+92-21-111-111-111"
+        },
+        {
+          "city": "Lahore",
+          "address": "Main Boulevard, Gulberg III",
+          "contact": "+92-42-222-222-222"
+        }
+      ]
+    }
+  },
+  "specs": {
+    "processor": "Intel Core i7 13th Gen",
+    "ram": "16GB DDR5",
+    "storage": "1TB SSD",
+    "graphics": {
+      "brand": "NVIDIA",
+      "model": "RTX 4060",
+      "vram": "8GB GDDR6"
+    },
+    "display": {
+      "size": "15.6 inch",
+      "resolution": "1920x1080",
+      "refresh_rate": "144Hz",
+      "type": "IPS"
+    },
+    "battery": {
+      "capacity": "86Wh",
+      "backup": "8 hours",
+      "charging": {
+        "type": "USB-C Fast Charge",
+        "power": "100W"
+      }
+    },
+    "ports": [
+      { "type": "USB-A", "count": 2, "version": "3.2" },
+      { "type": "USB-C", "count": 1, "version": "4.0" },
+      { "type": "HDMI", "count": 1, "version": "2.1" },
+      { "type": "Audio Jack", "count": 1 },
+      { "type": "Ethernet", "count": 1 }
+    ],
+    "keyboard": {
+      "backlit": true,
+      "layout": "US QWERTY",
+      "features": ["N-Key Rollover", "RGB Zones"]
+    }
+  },
+  "seller": {
+    "name": "TechZone.pk",
+    "rating": 4.8,
+    "contact": {
+      "email": "support@techzone.pk",
+      "phone": "+92-300-1234567"
+    },
+    "address": {
+      "city": "Islamabad",
+      "street": "Blue Area, Block C",
+      "postal_code": "44000"
+    }
+  },
+  "stock": {
+    "available": true,
+    "quantity": 25,
+    "last_updated": "2025-11-03T10:00:00Z",
+    "warehouses": [
+      { "city": "Karachi", "quantity": 10 },
+      { "city": "Lahore", "quantity": 8 },
+      { "city": "Islamabad", "quantity": 7 }
+    ]
+  },
+  "reviews": [
+    {
+      "user": "Ali Raza",
+      "rating": 5,
+      "comment": "Excellent performance and build quality!",
+      "date": "2025-10-25"
+    },
+    {
+      "user": "Sara Ahmed",
+      "rating": 4,
+      "comment": "Battery life could be better but overall great value.",
+      "date": "2025-10-30"
+    }
+  ],
+  "shipping": {
+    "free_shipping": true,
+    "estimated_delivery_days": 3,
+    "methods": [
+      { "type": "Standard", "duration": "3-5 days", "cost": 0 },
+      { "type": "Express", "duration": "1-2 days", "cost": 500 }
+    ]
+  },
+  "created_at": "2025-10-15T12:00:00Z",
+  "updated_at": "2025-11-03T09:30:00Z"
+}
